@@ -1,0 +1,1952 @@
+[
+  {
+    "id": "1",
+    "name": "Business 1",
+    "industry": "Retail",
+    "city": "Toronto",
+    "websiteStatus": "Critical",
+    "socialMediaStatus": "Optimized",
+    "googleBusinessStatus": "Needs Improvement",
+    "digitalPresenceScore": 70,
+    "leadPriority": "Medium",
+    "ownerName": "Owner 1",
+    "email": "owner1@business1.com",
+    "phone": "+1-555-01001",
+    "website": "https://www.business1.com",
+    "address": "1 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90001",
+    "metrics": {
+      "websiteScore": 20,
+      "socialMediaScore": 85,
+      "googleBusinessScore": 98,
+      "seoScore": 52,
+      "reviewScore": 73,
+      "contentScore": 91
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Business 2",
+    "industry": "Real Estate",
+    "city": "New York",
+    "websiteStatus": "Critical",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Critical",
+    "digitalPresenceScore": 71,
+    "leadPriority": "Medium",
+    "ownerName": "Owner 2",
+    "email": "owner2@business2.com",
+    "phone": "+1-555-01002",
+    "website": "https://www.business2.com",
+    "address": "2 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90002",
+    "metrics": {
+      "websiteScore": 68,
+      "socialMediaScore": 13,
+      "googleBusinessScore": 34,
+      "seoScore": 40,
+      "reviewScore": 25,
+      "contentScore": 66
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Business 3",
+    "industry": "Finance",
+    "city": "Berlin",
+    "websiteStatus": "Needs Improvement",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Optimized",
+    "digitalPresenceScore": 66,
+    "leadPriority": "Medium",
+    "ownerName": "Owner 3",
+    "email": "owner3@business3.com",
+    "phone": "+1-555-01003",
+    "website": "https://www.business3.com",
+    "address": "3 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90003",
+    "metrics": {
+      "websiteScore": 92,
+      "socialMediaScore": 83,
+      "googleBusinessScore": 81,
+      "seoScore": 18,
+      "reviewScore": 11,
+      "contentScore": 99
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Business 4",
+    "industry": "Education",
+    "city": "Toronto",
+    "websiteStatus": "Needs Improvement",
+    "socialMediaStatus": "Optimized",
+    "googleBusinessStatus": "Needs Improvement",
+    "digitalPresenceScore": 91,
+    "leadPriority": "Low",
+    "ownerName": "Owner 4",
+    "email": "owner4@business4.com",
+    "phone": "+1-555-01004",
+    "website": "https://www.business4.com",
+    "address": "4 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90004",
+    "metrics": {
+      "websiteScore": 74,
+      "socialMediaScore": 27,
+      "googleBusinessScore": 94,
+      "seoScore": 40,
+      "reviewScore": 88,
+      "contentScore": 53
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Business 5",
+    "industry": "Real Estate",
+    "city": "San Francisco",
+    "websiteStatus": "Critical",
+    "socialMediaStatus": "Critical",
+    "googleBusinessStatus": "Needs Improvement",
+    "digitalPresenceScore": 45,
+    "leadPriority": "High",
+    "ownerName": "Owner 5",
+    "email": "owner5@business5.com",
+    "phone": "+1-555-01005",
+    "website": "https://www.business5.com",
+    "address": "5 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90005",
+    "metrics": {
+      "websiteScore": 91,
+      "socialMediaScore": 57,
+      "googleBusinessScore": 39,
+      "seoScore": 41,
+      "reviewScore": 63,
+      "contentScore": 94
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Business 6",
+    "industry": "Education",
+    "city": "Toronto",
+    "websiteStatus": "Optimized",
+    "socialMediaStatus": "Critical",
+    "googleBusinessStatus": "Needs Improvement",
+    "digitalPresenceScore": 23,
+    "leadPriority": "High",
+    "ownerName": "Owner 6",
+    "email": "owner6@business6.com",
+    "phone": "+1-555-01006",
+    "website": "https://www.business6.com",
+    "address": "6 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90006",
+    "metrics": {
+      "websiteScore": 82,
+      "socialMediaScore": 64,
+      "googleBusinessScore": 100,
+      "seoScore": 19,
+      "reviewScore": 20,
+      "contentScore": 86
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Business 7",
+    "industry": "Retail",
+    "city": "Toronto",
+    "websiteStatus": "Needs Improvement",
+    "socialMediaStatus": "Critical",
+    "googleBusinessStatus": "Optimized",
+    "digitalPresenceScore": 59,
+    "leadPriority": "High",
+    "ownerName": "Owner 7",
+    "email": "owner7@business7.com",
+    "phone": "+1-555-01007",
+    "website": "https://www.business7.com",
+    "address": "7 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90007",
+    "metrics": {
+      "websiteScore": 97,
+      "socialMediaScore": 83,
+      "googleBusinessScore": 65,
+      "seoScore": 89,
+      "reviewScore": 28,
+      "contentScore": 82
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Business 8",
+    "industry": "Healthcare",
+    "city": "San Francisco",
+    "websiteStatus": "Critical",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Critical",
+    "digitalPresenceScore": 66,
+    "leadPriority": "Medium",
+    "ownerName": "Owner 8",
+    "email": "owner8@business8.com",
+    "phone": "+1-555-01008",
+    "website": "https://www.business8.com",
+    "address": "8 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90008",
+    "metrics": {
+      "websiteScore": 25,
+      "socialMediaScore": 75,
+      "googleBusinessScore": 92,
+      "seoScore": 67,
+      "reviewScore": 95,
+      "contentScore": 92
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "9",
+    "name": "Business 9",
+    "industry": "Finance",
+    "city": "San Francisco",
+    "websiteStatus": "Optimized",
+    "socialMediaStatus": "Critical",
+    "googleBusinessStatus": "Optimized",
+    "digitalPresenceScore": 93,
+    "leadPriority": "Low",
+    "ownerName": "Owner 9",
+    "email": "owner9@business9.com",
+    "phone": "+1-555-01009",
+    "website": "https://www.business9.com",
+    "address": "9 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90009",
+    "metrics": {
+      "websiteScore": 44,
+      "socialMediaScore": 47,
+      "googleBusinessScore": 40,
+      "seoScore": 77,
+      "reviewScore": 99,
+      "contentScore": 31
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Business 10",
+    "industry": "Retail",
+    "city": "Sydney",
+    "websiteStatus": "Critical",
+    "socialMediaStatus": "Critical",
+    "googleBusinessStatus": "Critical",
+    "digitalPresenceScore": 40,
+    "leadPriority": "High",
+    "ownerName": "Owner 10",
+    "email": "owner10@business10.com",
+    "phone": "+1-555-01010",
+    "website": "https://www.business10.com",
+    "address": "10 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90010",
+    "metrics": {
+      "websiteScore": 41,
+      "socialMediaScore": 63,
+      "googleBusinessScore": 80,
+      "seoScore": 21,
+      "reviewScore": 82,
+      "contentScore": 29
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "name": "Business 11",
+    "industry": "Healthcare",
+    "city": "New York",
+    "websiteStatus": "Optimized",
+    "socialMediaStatus": "Optimized",
+    "googleBusinessStatus": "Needs Improvement",
+    "digitalPresenceScore": 91,
+    "leadPriority": "Low",
+    "ownerName": "Owner 11",
+    "email": "owner11@business11.com",
+    "phone": "+1-555-01011",
+    "website": "https://www.business11.com",
+    "address": "11 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90011",
+    "metrics": {
+      "websiteScore": 66,
+      "socialMediaScore": 80,
+      "googleBusinessScore": 63,
+      "seoScore": 52,
+      "reviewScore": 80,
+      "contentScore": 100
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "name": "Business 12",
+    "industry": "Retail",
+    "city": "London",
+    "websiteStatus": "Optimized",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Critical",
+    "digitalPresenceScore": 13,
+    "leadPriority": "High",
+    "ownerName": "Owner 12",
+    "email": "owner12@business12.com",
+    "phone": "+1-555-01012",
+    "website": "https://www.business12.com",
+    "address": "12 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90012",
+    "metrics": {
+      "websiteScore": 17,
+      "socialMediaScore": 99,
+      "googleBusinessScore": 58,
+      "seoScore": 25,
+      "reviewScore": 22,
+      "contentScore": 88
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "name": "Business 13",
+    "industry": "Finance",
+    "city": "Toronto",
+    "websiteStatus": "Optimized",
+    "socialMediaStatus": "Optimized",
+    "googleBusinessStatus": "Needs Improvement",
+    "digitalPresenceScore": 85,
+    "leadPriority": "Low",
+    "ownerName": "Owner 13",
+    "email": "owner13@business13.com",
+    "phone": "+1-555-01013",
+    "website": "https://www.business13.com",
+    "address": "13 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90013",
+    "metrics": {
+      "websiteScore": 47,
+      "socialMediaScore": 20,
+      "googleBusinessScore": 58,
+      "seoScore": 45,
+      "reviewScore": 89,
+      "contentScore": 54
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "name": "Business 14",
+    "industry": "Finance",
+    "city": "San Francisco",
+    "websiteStatus": "Optimized",
+    "socialMediaStatus": "Optimized",
+    "googleBusinessStatus": "Critical",
+    "digitalPresenceScore": 39,
+    "leadPriority": "High",
+    "ownerName": "Owner 14",
+    "email": "owner14@business14.com",
+    "phone": "+1-555-01014",
+    "website": "https://www.business14.com",
+    "address": "14 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90014",
+    "metrics": {
+      "websiteScore": 36,
+      "socialMediaScore": 23,
+      "googleBusinessScore": 33,
+      "seoScore": 93,
+      "reviewScore": 17,
+      "contentScore": 70
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "15",
+    "name": "Business 15",
+    "industry": "Education",
+    "city": "New York",
+    "websiteStatus": "Critical",
+    "socialMediaStatus": "Critical",
+    "googleBusinessStatus": "Critical",
+    "digitalPresenceScore": 79,
+    "leadPriority": "Medium",
+    "ownerName": "Owner 15",
+    "email": "owner15@business15.com",
+    "phone": "+1-555-01015",
+    "website": "https://www.business15.com",
+    "address": "15 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90015",
+    "metrics": {
+      "websiteScore": 76,
+      "socialMediaScore": 54,
+      "googleBusinessScore": 20,
+      "seoScore": 13,
+      "reviewScore": 25,
+      "contentScore": 37
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "16",
+    "name": "Business 16",
+    "industry": "Finance",
+    "city": "New York",
+    "websiteStatus": "Critical",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Critical",
+    "digitalPresenceScore": 48,
+    "leadPriority": "High",
+    "ownerName": "Owner 16",
+    "email": "owner16@business16.com",
+    "phone": "+1-555-01016",
+    "website": "https://www.business16.com",
+    "address": "16 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90016",
+    "metrics": {
+      "websiteScore": 41,
+      "socialMediaScore": 59,
+      "googleBusinessScore": 53,
+      "seoScore": 43,
+      "reviewScore": 10,
+      "contentScore": 57
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "17",
+    "name": "Business 17",
+    "industry": "Education",
+    "city": "San Francisco",
+    "websiteStatus": "Needs Improvement",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Needs Improvement",
+    "digitalPresenceScore": 44,
+    "leadPriority": "High",
+    "ownerName": "Owner 17",
+    "email": "owner17@business17.com",
+    "phone": "+1-555-01017",
+    "website": "https://www.business17.com",
+    "address": "17 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90017",
+    "metrics": {
+      "websiteScore": 63,
+      "socialMediaScore": 36,
+      "googleBusinessScore": 97,
+      "seoScore": 51,
+      "reviewScore": 62,
+      "contentScore": 44
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "18",
+    "name": "Business 18",
+    "industry": "Healthcare",
+    "city": "New York",
+    "websiteStatus": "Needs Improvement",
+    "socialMediaStatus": "Optimized",
+    "googleBusinessStatus": "Optimized",
+    "digitalPresenceScore": 87,
+    "leadPriority": "Low",
+    "ownerName": "Owner 18",
+    "email": "owner18@business18.com",
+    "phone": "+1-555-01018",
+    "website": "https://www.business18.com",
+    "address": "18 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90018",
+    "metrics": {
+      "websiteScore": 53,
+      "socialMediaScore": 32,
+      "googleBusinessScore": 75,
+      "seoScore": 58,
+      "reviewScore": 55,
+      "contentScore": 72
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "19",
+    "name": "Business 19",
+    "industry": "Retail",
+    "city": "Toronto",
+    "websiteStatus": "Needs Improvement",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Critical",
+    "digitalPresenceScore": 98,
+    "leadPriority": "Low",
+    "ownerName": "Owner 19",
+    "email": "owner19@business19.com",
+    "phone": "+1-555-01019",
+    "website": "https://www.business19.com",
+    "address": "19 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90019",
+    "metrics": {
+      "websiteScore": 20,
+      "socialMediaScore": 86,
+      "googleBusinessScore": 55,
+      "seoScore": 49,
+      "reviewScore": 39,
+      "contentScore": 21
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "20",
+    "name": "Business 20",
+    "industry": "Real Estate",
+    "city": "Berlin",
+    "websiteStatus": "Needs Improvement",
+    "socialMediaStatus": "Critical",
+    "googleBusinessStatus": "Critical",
+    "digitalPresenceScore": 76,
+    "leadPriority": "Medium",
+    "ownerName": "Owner 20",
+    "email": "owner20@business20.com",
+    "phone": "+1-555-01020",
+    "website": "https://www.business20.com",
+    "address": "20 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90020",
+    "metrics": {
+      "websiteScore": 73,
+      "socialMediaScore": 97,
+      "googleBusinessScore": 25,
+      "seoScore": 79,
+      "reviewScore": 18,
+      "contentScore": 13
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "21",
+    "name": "Business 21",
+    "industry": "Finance",
+    "city": "Berlin",
+    "websiteStatus": "Critical",
+    "socialMediaStatus": "Critical",
+    "googleBusinessStatus": "Optimized",
+    "digitalPresenceScore": 27,
+    "leadPriority": "High",
+    "ownerName": "Owner 21",
+    "email": "owner21@business21.com",
+    "phone": "+1-555-01021",
+    "website": "https://www.business21.com",
+    "address": "21 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90021",
+    "metrics": {
+      "websiteScore": 13,
+      "socialMediaScore": 55,
+      "googleBusinessScore": 90,
+      "seoScore": 13,
+      "reviewScore": 48,
+      "contentScore": 53
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "22",
+    "name": "Business 22",
+    "industry": "Healthcare",
+    "city": "Toronto",
+    "websiteStatus": "Needs Improvement",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Optimized",
+    "digitalPresenceScore": 67,
+    "leadPriority": "Medium",
+    "ownerName": "Owner 22",
+    "email": "owner22@business22.com",
+    "phone": "+1-555-01022",
+    "website": "https://www.business22.com",
+    "address": "22 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90022",
+    "metrics": {
+      "websiteScore": 42,
+      "socialMediaScore": 91,
+      "googleBusinessScore": 30,
+      "seoScore": 40,
+      "reviewScore": 10,
+      "contentScore": 63
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "23",
+    "name": "Business 23",
+    "industry": "Healthcare",
+    "city": "San Francisco",
+    "websiteStatus": "Needs Improvement",
+    "socialMediaStatus": "Optimized",
+    "googleBusinessStatus": "Critical",
+    "digitalPresenceScore": 43,
+    "leadPriority": "High",
+    "ownerName": "Owner 23",
+    "email": "owner23@business23.com",
+    "phone": "+1-555-01023",
+    "website": "https://www.business23.com",
+    "address": "23 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90023",
+    "metrics": {
+      "websiteScore": 39,
+      "socialMediaScore": 40,
+      "googleBusinessScore": 71,
+      "seoScore": 78,
+      "reviewScore": 67,
+      "contentScore": 68
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "24",
+    "name": "Business 24",
+    "industry": "Real Estate",
+    "city": "London",
+    "websiteStatus": "Optimized",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Optimized",
+    "digitalPresenceScore": 11,
+    "leadPriority": "High",
+    "ownerName": "Owner 24",
+    "email": "owner24@business24.com",
+    "phone": "+1-555-01024",
+    "website": "https://www.business24.com",
+    "address": "24 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90024",
+    "metrics": {
+      "websiteScore": 41,
+      "socialMediaScore": 74,
+      "googleBusinessScore": 48,
+      "seoScore": 39,
+      "reviewScore": 13,
+      "contentScore": 28
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "25",
+    "name": "Business 25",
+    "industry": "Technology",
+    "city": "Toronto",
+    "websiteStatus": "Optimized",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Critical",
+    "digitalPresenceScore": 38,
+    "leadPriority": "High",
+    "ownerName": "Owner 25",
+    "email": "owner25@business25.com",
+    "phone": "+1-555-01025",
+    "website": "https://www.business25.com",
+    "address": "25 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90025",
+    "metrics": {
+      "websiteScore": 30,
+      "socialMediaScore": 13,
+      "googleBusinessScore": 55,
+      "seoScore": 58,
+      "reviewScore": 81,
+      "contentScore": 43
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "26",
+    "name": "Business 26",
+    "industry": "Technology",
+    "city": "New York",
+    "websiteStatus": "Critical",
+    "socialMediaStatus": "Critical",
+    "googleBusinessStatus": "Needs Improvement",
+    "digitalPresenceScore": 18,
+    "leadPriority": "High",
+    "ownerName": "Owner 26",
+    "email": "owner26@business26.com",
+    "phone": "+1-555-01026",
+    "website": "https://www.business26.com",
+    "address": "26 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90026",
+    "metrics": {
+      "websiteScore": 15,
+      "socialMediaScore": 44,
+      "googleBusinessScore": 16,
+      "seoScore": 62,
+      "reviewScore": 100,
+      "contentScore": 14
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "27",
+    "name": "Business 27",
+    "industry": "Retail",
+    "city": "New York",
+    "websiteStatus": "Critical",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Needs Improvement",
+    "digitalPresenceScore": 88,
+    "leadPriority": "Low",
+    "ownerName": "Owner 27",
+    "email": "owner27@business27.com",
+    "phone": "+1-555-01027",
+    "website": "https://www.business27.com",
+    "address": "27 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90027",
+    "metrics": {
+      "websiteScore": 45,
+      "socialMediaScore": 30,
+      "googleBusinessScore": 89,
+      "seoScore": 44,
+      "reviewScore": 43,
+      "contentScore": 35
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "28",
+    "name": "Business 28",
+    "industry": "Finance",
+    "city": "Sydney",
+    "websiteStatus": "Needs Improvement",
+    "socialMediaStatus": "Critical",
+    "googleBusinessStatus": "Optimized",
+    "digitalPresenceScore": 77,
+    "leadPriority": "Medium",
+    "ownerName": "Owner 28",
+    "email": "owner28@business28.com",
+    "phone": "+1-555-01028",
+    "website": "https://www.business28.com",
+    "address": "28 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90028",
+    "metrics": {
+      "websiteScore": 78,
+      "socialMediaScore": 93,
+      "googleBusinessScore": 43,
+      "seoScore": 41,
+      "reviewScore": 70,
+      "contentScore": 23
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "29",
+    "name": "Business 29",
+    "industry": "Technology",
+    "city": "San Francisco",
+    "websiteStatus": "Critical",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Needs Improvement",
+    "digitalPresenceScore": 62,
+    "leadPriority": "Medium",
+    "ownerName": "Owner 29",
+    "email": "owner29@business29.com",
+    "phone": "+1-555-01029",
+    "website": "https://www.business29.com",
+    "address": "29 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90029",
+    "metrics": {
+      "websiteScore": 13,
+      "socialMediaScore": 49,
+      "googleBusinessScore": 97,
+      "seoScore": 56,
+      "reviewScore": 45,
+      "contentScore": 12
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "30",
+    "name": "Business 30",
+    "industry": "Real Estate",
+    "city": "Toronto",
+    "websiteStatus": "Needs Improvement",
+    "socialMediaStatus": "Optimized",
+    "googleBusinessStatus": "Optimized",
+    "digitalPresenceScore": 92,
+    "leadPriority": "Low",
+    "ownerName": "Owner 30",
+    "email": "owner30@business30.com",
+    "phone": "+1-555-01030",
+    "website": "https://www.business30.com",
+    "address": "30 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90030",
+    "metrics": {
+      "websiteScore": 88,
+      "socialMediaScore": 61,
+      "googleBusinessScore": 27,
+      "seoScore": 98,
+      "reviewScore": 97,
+      "contentScore": 48
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "31",
+    "name": "Business 31",
+    "industry": "Real Estate",
+    "city": "Toronto",
+    "websiteStatus": "Critical",
+    "socialMediaStatus": "Optimized",
+    "googleBusinessStatus": "Needs Improvement",
+    "digitalPresenceScore": 29,
+    "leadPriority": "High",
+    "ownerName": "Owner 31",
+    "email": "owner31@business31.com",
+    "phone": "+1-555-01031",
+    "website": "https://www.business31.com",
+    "address": "31 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90031",
+    "metrics": {
+      "websiteScore": 95,
+      "socialMediaScore": 15,
+      "googleBusinessScore": 66,
+      "seoScore": 69,
+      "reviewScore": 58,
+      "contentScore": 64
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "32",
+    "name": "Business 32",
+    "industry": "Retail",
+    "city": "New York",
+    "websiteStatus": "Optimized",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Needs Improvement",
+    "digitalPresenceScore": 92,
+    "leadPriority": "Low",
+    "ownerName": "Owner 32",
+    "email": "owner32@business32.com",
+    "phone": "+1-555-01032",
+    "website": "https://www.business32.com",
+    "address": "32 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90032",
+    "metrics": {
+      "websiteScore": 90,
+      "socialMediaScore": 16,
+      "googleBusinessScore": 82,
+      "seoScore": 88,
+      "reviewScore": 69,
+      "contentScore": 23
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "33",
+    "name": "Business 33",
+    "industry": "Education",
+    "city": "Toronto",
+    "websiteStatus": "Needs Improvement",
+    "socialMediaStatus": "Optimized",
+    "googleBusinessStatus": "Critical",
+    "digitalPresenceScore": 99,
+    "leadPriority": "Low",
+    "ownerName": "Owner 33",
+    "email": "owner33@business33.com",
+    "phone": "+1-555-01033",
+    "website": "https://www.business33.com",
+    "address": "33 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90033",
+    "metrics": {
+      "websiteScore": 93,
+      "socialMediaScore": 35,
+      "googleBusinessScore": 78,
+      "seoScore": 33,
+      "reviewScore": 34,
+      "contentScore": 75
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "34",
+    "name": "Business 34",
+    "industry": "Finance",
+    "city": "New York",
+    "websiteStatus": "Optimized",
+    "socialMediaStatus": "Optimized",
+    "googleBusinessStatus": "Critical",
+    "digitalPresenceScore": 68,
+    "leadPriority": "Medium",
+    "ownerName": "Owner 34",
+    "email": "owner34@business34.com",
+    "phone": "+1-555-01034",
+    "website": "https://www.business34.com",
+    "address": "34 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90034",
+    "metrics": {
+      "websiteScore": 72,
+      "socialMediaScore": 95,
+      "googleBusinessScore": 94,
+      "seoScore": 71,
+      "reviewScore": 22,
+      "contentScore": 11
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "35",
+    "name": "Business 35",
+    "industry": "Retail",
+    "city": "San Francisco",
+    "websiteStatus": "Critical",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Optimized",
+    "digitalPresenceScore": 76,
+    "leadPriority": "Medium",
+    "ownerName": "Owner 35",
+    "email": "owner35@business35.com",
+    "phone": "+1-555-01035",
+    "website": "https://www.business35.com",
+    "address": "35 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90035",
+    "metrics": {
+      "websiteScore": 85,
+      "socialMediaScore": 96,
+      "googleBusinessScore": 63,
+      "seoScore": 97,
+      "reviewScore": 39,
+      "contentScore": 77
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "36",
+    "name": "Business 36",
+    "industry": "Finance",
+    "city": "London",
+    "websiteStatus": "Critical",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Optimized",
+    "digitalPresenceScore": 29,
+    "leadPriority": "High",
+    "ownerName": "Owner 36",
+    "email": "owner36@business36.com",
+    "phone": "+1-555-01036",
+    "website": "https://www.business36.com",
+    "address": "36 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90036",
+    "metrics": {
+      "websiteScore": 54,
+      "socialMediaScore": 61,
+      "googleBusinessScore": 23,
+      "seoScore": 27,
+      "reviewScore": 58,
+      "contentScore": 78
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "37",
+    "name": "Business 37",
+    "industry": "Healthcare",
+    "city": "Berlin",
+    "websiteStatus": "Optimized",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Critical",
+    "digitalPresenceScore": 47,
+    "leadPriority": "High",
+    "ownerName": "Owner 37",
+    "email": "owner37@business37.com",
+    "phone": "+1-555-01037",
+    "website": "https://www.business37.com",
+    "address": "37 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90037",
+    "metrics": {
+      "websiteScore": 88,
+      "socialMediaScore": 20,
+      "googleBusinessScore": 34,
+      "seoScore": 36,
+      "reviewScore": 76,
+      "contentScore": 11
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "38",
+    "name": "Business 38",
+    "industry": "Technology",
+    "city": "London",
+    "websiteStatus": "Needs Improvement",
+    "socialMediaStatus": "Critical",
+    "googleBusinessStatus": "Needs Improvement",
+    "digitalPresenceScore": 39,
+    "leadPriority": "High",
+    "ownerName": "Owner 38",
+    "email": "owner38@business38.com",
+    "phone": "+1-555-01038",
+    "website": "https://www.business38.com",
+    "address": "38 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90038",
+    "metrics": {
+      "websiteScore": 64,
+      "socialMediaScore": 30,
+      "googleBusinessScore": 20,
+      "seoScore": 22,
+      "reviewScore": 21,
+      "contentScore": 21
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "39",
+    "name": "Business 39",
+    "industry": "Real Estate",
+    "city": "Sydney",
+    "websiteStatus": "Needs Improvement",
+    "socialMediaStatus": "Optimized",
+    "googleBusinessStatus": "Critical",
+    "digitalPresenceScore": 97,
+    "leadPriority": "Low",
+    "ownerName": "Owner 39",
+    "email": "owner39@business39.com",
+    "phone": "+1-555-01039",
+    "website": "https://www.business39.com",
+    "address": "39 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90039",
+    "metrics": {
+      "websiteScore": 85,
+      "socialMediaScore": 87,
+      "googleBusinessScore": 94,
+      "seoScore": 23,
+      "reviewScore": 32,
+      "contentScore": 18
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "40",
+    "name": "Business 40",
+    "industry": "Technology",
+    "city": "San Francisco",
+    "websiteStatus": "Critical",
+    "socialMediaStatus": "Critical",
+    "googleBusinessStatus": "Needs Improvement",
+    "digitalPresenceScore": 85,
+    "leadPriority": "Low",
+    "ownerName": "Owner 40",
+    "email": "owner40@business40.com",
+    "phone": "+1-555-01040",
+    "website": "https://www.business40.com",
+    "address": "40 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90040",
+    "metrics": {
+      "websiteScore": 27,
+      "socialMediaScore": 50,
+      "googleBusinessScore": 64,
+      "seoScore": 79,
+      "reviewScore": 95,
+      "contentScore": 55
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "41",
+    "name": "Business 41",
+    "industry": "Technology",
+    "city": "Berlin",
+    "websiteStatus": "Optimized",
+    "socialMediaStatus": "Critical",
+    "googleBusinessStatus": "Needs Improvement",
+    "digitalPresenceScore": 19,
+    "leadPriority": "High",
+    "ownerName": "Owner 41",
+    "email": "owner41@business41.com",
+    "phone": "+1-555-01041",
+    "website": "https://www.business41.com",
+    "address": "41 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90041",
+    "metrics": {
+      "websiteScore": 78,
+      "socialMediaScore": 88,
+      "googleBusinessScore": 27,
+      "seoScore": 74,
+      "reviewScore": 42,
+      "contentScore": 37
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "42",
+    "name": "Business 42",
+    "industry": "Technology",
+    "city": "Sydney",
+    "websiteStatus": "Needs Improvement",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Needs Improvement",
+    "digitalPresenceScore": 64,
+    "leadPriority": "Medium",
+    "ownerName": "Owner 42",
+    "email": "owner42@business42.com",
+    "phone": "+1-555-01042",
+    "website": "https://www.business42.com",
+    "address": "42 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90042",
+    "metrics": {
+      "websiteScore": 35,
+      "socialMediaScore": 47,
+      "googleBusinessScore": 88,
+      "seoScore": 51,
+      "reviewScore": 20,
+      "contentScore": 21
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "43",
+    "name": "Business 43",
+    "industry": "Real Estate",
+    "city": "New York",
+    "websiteStatus": "Optimized",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Optimized",
+    "digitalPresenceScore": 39,
+    "leadPriority": "High",
+    "ownerName": "Owner 43",
+    "email": "owner43@business43.com",
+    "phone": "+1-555-01043",
+    "website": "https://www.business43.com",
+    "address": "43 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90043",
+    "metrics": {
+      "websiteScore": 82,
+      "socialMediaScore": 55,
+      "googleBusinessScore": 64,
+      "seoScore": 43,
+      "reviewScore": 44,
+      "contentScore": 36
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "44",
+    "name": "Business 44",
+    "industry": "Finance",
+    "city": "Berlin",
+    "websiteStatus": "Needs Improvement",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Critical",
+    "digitalPresenceScore": 44,
+    "leadPriority": "High",
+    "ownerName": "Owner 44",
+    "email": "owner44@business44.com",
+    "phone": "+1-555-01044",
+    "website": "https://www.business44.com",
+    "address": "44 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90044",
+    "metrics": {
+      "websiteScore": 11,
+      "socialMediaScore": 23,
+      "googleBusinessScore": 50,
+      "seoScore": 41,
+      "reviewScore": 24,
+      "contentScore": 87
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "45",
+    "name": "Business 45",
+    "industry": "Real Estate",
+    "city": "Toronto",
+    "websiteStatus": "Optimized",
+    "socialMediaStatus": "Optimized",
+    "googleBusinessStatus": "Critical",
+    "digitalPresenceScore": 16,
+    "leadPriority": "High",
+    "ownerName": "Owner 45",
+    "email": "owner45@business45.com",
+    "phone": "+1-555-01045",
+    "website": "https://www.business45.com",
+    "address": "45 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90045",
+    "metrics": {
+      "websiteScore": 53,
+      "socialMediaScore": 68,
+      "googleBusinessScore": 41,
+      "seoScore": 65,
+      "reviewScore": 49,
+      "contentScore": 95
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "46",
+    "name": "Business 46",
+    "industry": "Retail",
+    "city": "San Francisco",
+    "websiteStatus": "Critical",
+    "socialMediaStatus": "Critical",
+    "googleBusinessStatus": "Critical",
+    "digitalPresenceScore": 90,
+    "leadPriority": "Low",
+    "ownerName": "Owner 46",
+    "email": "owner46@business46.com",
+    "phone": "+1-555-01046",
+    "website": "https://www.business46.com",
+    "address": "46 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90046",
+    "metrics": {
+      "websiteScore": 22,
+      "socialMediaScore": 64,
+      "googleBusinessScore": 72,
+      "seoScore": 55,
+      "reviewScore": 52,
+      "contentScore": 66
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "47",
+    "name": "Business 47",
+    "industry": "Healthcare",
+    "city": "Berlin",
+    "websiteStatus": "Needs Improvement",
+    "socialMediaStatus": "Critical",
+    "googleBusinessStatus": "Optimized",
+    "digitalPresenceScore": 90,
+    "leadPriority": "Low",
+    "ownerName": "Owner 47",
+    "email": "owner47@business47.com",
+    "phone": "+1-555-01047",
+    "website": "https://www.business47.com",
+    "address": "47 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90047",
+    "metrics": {
+      "websiteScore": 60,
+      "socialMediaScore": 51,
+      "googleBusinessScore": 20,
+      "seoScore": 17,
+      "reviewScore": 62,
+      "contentScore": 30
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "48",
+    "name": "Business 48",
+    "industry": "Retail",
+    "city": "Toronto",
+    "websiteStatus": "Optimized",
+    "socialMediaStatus": "Critical",
+    "googleBusinessStatus": "Critical",
+    "digitalPresenceScore": 47,
+    "leadPriority": "High",
+    "ownerName": "Owner 48",
+    "email": "owner48@business48.com",
+    "phone": "+1-555-01048",
+    "website": "https://www.business48.com",
+    "address": "48 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90048",
+    "metrics": {
+      "websiteScore": 59,
+      "socialMediaScore": 21,
+      "googleBusinessScore": 85,
+      "seoScore": 24,
+      "reviewScore": 79,
+      "contentScore": 92
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "49",
+    "name": "Business 49",
+    "industry": "Real Estate",
+    "city": "New York",
+    "websiteStatus": "Needs Improvement",
+    "socialMediaStatus": "Needs Improvement",
+    "googleBusinessStatus": "Optimized",
+    "digitalPresenceScore": 47,
+    "leadPriority": "High",
+    "ownerName": "Owner 49",
+    "email": "owner49@business49.com",
+    "phone": "+1-555-01049",
+    "website": "https://www.business49.com",
+    "address": "49 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90049",
+    "metrics": {
+      "websiteScore": 75,
+      "socialMediaScore": 63,
+      "googleBusinessScore": 96,
+      "seoScore": 58,
+      "reviewScore": 16,
+      "contentScore": 81
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  },
+  {
+    "id": "50",
+    "name": "Business 50",
+    "industry": "Education",
+    "city": "New York",
+    "websiteStatus": "Optimized",
+    "socialMediaStatus": "Optimized",
+    "googleBusinessStatus": "Optimized",
+    "digitalPresenceScore": 82,
+    "leadPriority": "Low",
+    "ownerName": "Owner 50",
+    "email": "owner50@business50.com",
+    "phone": "+1-555-01050",
+    "website": "https://www.business50.com",
+    "address": "50 Main St",
+    "state": "CA",
+    "country": "USA",
+    "pinCode": "90050",
+    "metrics": {
+      "websiteScore": 89,
+      "socialMediaScore": 36,
+      "googleBusinessScore": 41,
+      "seoScore": 31,
+      "reviewScore": 17,
+      "contentScore": 58
+    },
+    "recommendations": [
+      {
+        "title": "Improve SEO",
+        "description": "Optimize meta tags.",
+        "priority": "Medium"
+      },
+      {
+        "title": "Create Instagram Page",
+        "description": "Engage with customers.",
+        "priority": "High"
+      }
+    ]
+  }
+]
