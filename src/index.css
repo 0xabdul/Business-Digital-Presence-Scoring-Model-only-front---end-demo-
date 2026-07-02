@@ -4,7 +4,22 @@
 
 @layer base {
   body {
-    @apply bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-100 antialiased;
+    @apply bg-white text-[#444444] antialiased dark:bg-[#0B0F19] dark:text-gray-300 transition-colors duration-300;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-[#111111] dark:text-white font-bold transition-colors duration-300;
+  }
+  a {
+    @apply text-[#FF5841] transition-colors duration-200 hover:text-[#C53678];
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/90 dark:bg-[#161B22]/90 backdrop-blur-xl border border-gray-200/80 dark:border-white/10 shadow-soft transition-all duration-300;
+  }
+  .glass-panel {
+    @apply bg-gray-50/80 dark:bg-[#1f2633]/80 backdrop-blur-lg border border-gray-200/60 dark:border-white/5 rounded-xl transition-all duration-300;
   }
 }
 
@@ -17,8 +32,58 @@
   @apply bg-transparent;
 }
 ::-webkit-scrollbar-thumb {
-  @apply bg-gray-300 dark:bg-gray-700 rounded-full;
+  @apply bg-gray-200 dark:bg-white/20 rounded-full hover:bg-gray-300 dark:hover:bg-white/30;
 }
-::-webkit-scrollbar-thumb:hover {
-  @apply bg-gray-400 dark:bg-gray-600;
+
+/* Universal Dark Mode Overrides for Hardcoded Light Utilities across all cards and pages */
+.dark .text-\[\#111111\],
+.dark .text-gray-900,
+.dark .text-gray-800,
+.dark .text-gray-700 {
+  color: #f3f4f6 !important;
+}
+
+.dark .text-\[\#444444\],
+.dark .text-\[\#666666\],
+.dark .text-gray-600,
+.dark .text-gray-500 {
+  color: #d1d5db !important;
+}
+
+.dark .bg-\[\#FFF0ED\],
+.dark .bg-\[\#FFF5F2\],
+.dark .bg-gray-50,
+.dark .bg-gray-100 {
+  background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+.dark .border-gray-100,
+.dark .border-gray-200,
+.dark .border-gray-300,
+.dark .border-\[\#FF5841\]\/10 {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.dark .divide-gray-100 > :not([hidden]) ~ :not([hidden]),
+.dark .divide-gray-200 > :not([hidden]) ~ :not([hidden]) {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+.dark table thead tr {
+  border-bottom-color: rgba(255, 255, 255, 0.15) !important;
+}
+.dark table tbody tr {
+  border-bottom-color: rgba(255, 255, 255, 0.05) !important;
+}
+.dark table tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.04) !important;
+}
+
+/* React Hot Toast Universal Dark Mode Styling */
+.dark [role="status"],
+.dark [data-hot-toast] > div {
+  background-color: #161B22 !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6) !important;
 }

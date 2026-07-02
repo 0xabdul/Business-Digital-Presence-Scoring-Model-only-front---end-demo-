@@ -13,7 +13,7 @@ export const MainLayout = () => {
   }
 
   return (
-    <div className="flex h-screen bg-gray-50 dark:bg-gray-900">
+    <div className="flex h-screen bg-[#F8FAFC] dark:bg-[#0B0F19] transition-colors duration-300">
       <Sidebar isOpen={sidebarOpen} closeSidebar={() => setSidebarOpen(false)} />
       
       <div className="flex-1 flex flex-col min-w-0 lg:ml-64 transition-all duration-300">

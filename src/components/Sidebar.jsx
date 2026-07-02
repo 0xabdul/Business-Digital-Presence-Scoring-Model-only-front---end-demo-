@@ -3,7 +3,7 @@ import { FiHome, FiBriefcase, FiPlusSquare, FiPieChart, FiUser, FiSettings, FiLo
 import { useAuth } from '../context/AuthContext';
 import { cn } from '../utils/cn';
 
-const navItems = [
+const adminNavItems = [
   { name: 'Dashboard', path: '/', icon: FiHome },
   { name: 'Businesses', path: '/businesses', icon: FiBriefcase },
   { name: 'Add Business', path: '/add-business', icon: FiPlusSquare },
@@ -12,8 +12,16 @@ const navItems = [
   { name: 'Settings', path: '/settings', icon: FiSettings },
 ];
 
+const userNavItems = [
+  { name: 'My Dashboard', path: '/', icon: FiHome },
+  { name: 'My Profile', path: '/profile', icon: FiUser },
+  { name: 'Settings', path: '/settings', icon: FiSettings },
+];
+
 export const Sidebar = ({ isOpen, closeSidebar }) => {
-  const { logout } = useAuth();
+  const { user, logout } = useAuth();
+  
+  const navItems = user?.role === 'admin' ? adminNavItems : userNavItems;
 
   return (
     <>
@@ -23,14 +31,20 @@ export const Sidebar = ({ isOpen, closeSidebar }) => {
       )}
       
       <aside className={cn(
-        "fixed top-0 left-0 h-full w-64 bg-white dark:bg-gray-800 border-r border-gray-200 dark:border-gray-700 z-50 transition-transform duration-300 ease-in-out flex flex-col",
+        "fixed top-0 left-0 h-full w-64 bg-white dark:bg-[#161B22] border-r border-gray-200 dark:border-white/10 z-50 transition-all duration-300 ease-in-out flex flex-col",
         isOpen ? "translate-x-0" : "-translate-x-full lg:translate-x-0"
       )}>
-        <div className="h-16 flex items-center justify-between px-6 border-b border-gray-200 dark:border-gray-700">
-          <h1 className="text-xl font-bold text-primary-600 dark:text-primary-400">ScoreAI</h1>
-          <button onClick={closeSidebar} className="lg:hidden text-gray-500 hover:text-gray-700 dark:text-gray-400">
+        <div className="h-16 flex items-center justify-between px-6 border-b border-gray-200 dark:border-white/10">
+          <h1 className="text-xl font-bold bg-gradient-to-r from-[#FF5841] to-[#C53678] bg-clip-text text-transparent">ScoreAI</h1>
+          <button onClick={closeSidebar} className="lg:hidden text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-white">
             <FiX size={24} />
           </button>
+        </div>
+
+        <div className="px-6 py-4 border-b border-gray-100 dark:border-white/5">
+          <p className="text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider">
+            {user?.role === 'admin' ? 'Admin Portal' : 'User Portal'}
+          </p>
         </div>
 
         <nav className="flex-1 overflow-y-auto py-4 px-3 space-y-1">
@@ -42,10 +56,10 @@ export const Sidebar = ({ isOpen, closeSidebar }) => {
                 if (window.innerWidth < 1024) closeSidebar();
               }}
               className={({ isActive }) => cn(
-                "flex items-center gap-3 px-3 py-2.5 rounded-lg font-medium transition-colors",
+                "flex items-center gap-3 px-3 py-2.5 rounded-[12px] font-medium transition-all duration-200",
                 isActive 
-                  ? "bg-primary-50 text-primary-700 dark:bg-primary-900/50 dark:text-primary-300" 
-                  : "text-gray-600 hover:bg-gray-50 dark:text-gray-300 dark:hover:bg-gray-700"
+                  ? "bg-gradient-to-r from-[#FF5841] to-[#E04832] text-white shadow-soft" 
+                  : "text-[#444444] dark:text-gray-300 hover:bg-[#FFF0ED] dark:hover:bg-white/5 hover:text-[#FF5841] dark:hover:text-[#FF5841]"
               )}
             >
               <item.icon size={20} />
@@ -54,10 +68,10 @@ export const Sidebar = ({ isOpen, closeSidebar }) => {
           ))}
         </nav>
 
-        <div className="p-4 border-t border-gray-200 dark:border-gray-700">
+        <div className="p-4 border-t border-gray-200 dark:border-white/10">
           <button 
             onClick={logout}
-            className="flex w-full items-center gap-3 px-3 py-2.5 text-red-600 hover:bg-red-50 dark:text-red-400 dark:hover:bg-red-900/30 rounded-lg font-medium transition-colors"
+            className="flex w-full items-center gap-3 px-3 py-2.5 text-[#C53678] hover:bg-[#FBEBEE] dark:hover:bg-white/5 rounded-[12px] font-medium transition-colors duration-200"
           >
             <FiLogOut size={20} />
             Logout
